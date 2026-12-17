@@ -10,8 +10,8 @@ An advanced Excel analytics project built around a fictional UK B2B office suppl
 
 ## Dashboard Preview
 
-<!-- Add screenshots here -->
-![Dashboard](images/dashboard.png)
+<img width="716" height="620" alt="Screenshot 2026-12-17 at 2 14 39 PM" src="https://github.com/user-attachments/assets/bbbc2b99-b547-4f21-b57e-86ea2a08560d" />
+
 
 ## Key Findings
 
